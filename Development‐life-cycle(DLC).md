@@ -4,7 +4,30 @@ Welcome to the Todo-challenge wiki!
 > 09-02-2024
 
 ## De opdracht
-Ik heb de opdracht gekregen om een applicatie te bouwen waar de gebruiker taken kan toevoegen, bewerken, voltooien en verwijderen. Het moet ook de taken weergeven die de gebruiker heeft toegevoegd. De taken moeten uit een API komen en zo moet de data ook weer uit de API verwijderd en bewerkt kunnen worden.
+Ik heb de opdracht gekregen om een applicatie te bouwen waar de gebruiker taken kan toevoegen, bewerken, voltooien en verwijderen. Het moet ook de taken weergeven die de gebruiker heeft toegevoegd. De taken moeten uit een API komen en zo moet de data ook weer uit de API verwijderd en bewerkt kunnen worden. Verder moet de opdracht volledig gemaakt worden in nextjs en wordt er een neppe API voor me aangemaakt waar ik dingen dus mee kan doen. 
+
+Ik heb hiervoor een nieuwe nextjs project aangemaakt. Ik heb daarvoor deze website gebruikt: https://nextjs.org/learn-pages-router/basics/create-nextjs-app/setup
+
+Je krijgt een voorbeeld command om in je terminal te stoppen:
+```
+npx create-next-app@latest nextjs-blog --use-npm --example "https://github.com/vercel/next-learn/tree/main/basics/learn-starter"
+```
+Ik heb echter alleen deze command gebruikt: 
+```
+npx create-next-app@latest
+```
+Daarna krijg je een reeks aan vragen waar je kiest wat je nodig hebt: 
+
+<img width="775" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/cdfe213e-5b71-4885-9166-a99f0ce39553">
+
+Als dit gebeurd is typ je dit om de website lokaal te laten draaien op je device:
+
+```
+npm run dev
+```
+Ook heb ik nodeJS moeten downloaden, ik heb deze link gebruikt: https://nodejs.org/en/download
+
+Verder heb ik in de terminal 
 
 ## Deadline
 
