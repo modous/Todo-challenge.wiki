@@ -6,6 +6,8 @@ Welcome to the Todo-challenge wiki!
 ## De opdracht
 Ik heb de opdracht gekregen om een applicatie te bouwen waar de gebruiker taken kan toevoegen, bewerken, voltooien en verwijderen. Het moet ook de taken weergeven die de gebruiker heeft toegevoegd. De taken moeten uit een API komen en zo moet de data ook weer uit de API verwijderd en bewerkt kunnen worden. Verder moet de opdracht volledig gemaakt worden in nextjs en wordt er een neppe API voor me aangemaakt waar ik dingen dus mee kan doen. 
 
+Hierbij de opdracht: https://docs.google.com/document/d/1hoY4uB8FhehC4Cy4CbclFpVICtt0DpmOIKyDDtHQeWA/edit?pli=1
+
 Ik heb hiervoor een nieuwe nextjs project aangemaakt. Ik heb daarvoor deze website gebruikt: https://nextjs.org/learn-pages-router/basics/create-nextjs-app/setup
 
 Je krijgt een voorbeeld command om in je terminal te stoppen:
