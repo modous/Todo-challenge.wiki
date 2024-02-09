@@ -29,7 +29,11 @@ npm run dev
 ```
 Ook heb ik nodeJS moeten downloaden, ik heb deze link gebruikt: https://nodejs.org/en/download
 
-Verder heb ik in de terminal 
+Verder heb ik in de terminal deze code uitgevoerd om de npm packages te downloaden:
+
+```
+npm run dev
+```
 
 ## Deadline
 
