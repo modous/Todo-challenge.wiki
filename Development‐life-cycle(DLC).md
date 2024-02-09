@@ -54,3 +54,16 @@ Ik heb deze projectboard over gekopieerd naar mijn repository en hem verder uitg
 
 Hierbij nog de link naar mijn projectboard: https://github.com/users/modous/projects/6/views/1?visibleFields=%5B%22Title%22%2C%22Assignees%22%2C%22Status%22%2C76985701%2C76985703%2C76985702%2C76985704%2C%22Labels%22%5D
 
+
+## Pull request
+>09-02-2024
+
+Ik heb na het klaarzetten van mijn nextjs project een pull request gedaan. Ik heb hiervoor in de titel heel specifiek de ticket naam en nummer in gezet en zit daar ook de link naar mijn ticket in:
+
+<img width="947" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/a47933c6-d56b-4b6a-8fbe-f85cc62486ed">
+
+Ik heb hierna een bericht gestuurd naar mijn buddy Jaer, die mij nog feedback heeft gegeven. Ik moest namelijk de template code nog weghalen. Nadat ik de comments geresolved had heb ik weer een bericht via Slack naar Jaer gestuurd die hem toen heeft approved. Ik kon nu de pull request mergen:
+
+<img width="925" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/dca35dd2-f86a-4c39-88cc-51d9d8dcbfae">
+
+
