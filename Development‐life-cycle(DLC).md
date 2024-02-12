@@ -55,6 +55,12 @@ Ik heb deze projectboard over gekopieerd naar mijn repository en hem verder uitg
 Hierbij nog de link naar mijn projectboard: https://github.com/users/modous/projects/6/views/1?visibleFields=%5B%22Title%22%2C%22Assignees%22%2C%22Status%22%2C76985701%2C76985703%2C76985702%2C76985704%2C%22Labels%22%5D
 
 
+# Ontwerpen
+
+# Bouwen
+
+# Integreren
+
 ## Pull request
 >09-02-2024
 
