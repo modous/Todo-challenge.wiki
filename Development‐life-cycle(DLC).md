@@ -130,6 +130,17 @@ Bij de active state heb ik een lijstje met de requirements waaraan de state moet
 - Als je tab klikt terwijl je aan het aanpassen bent moet hij de aanpassingen opslaan
 - Als opslaan niet lukt dan moet hij de waarde resetten naar voorheen
 
+## Icon component
+
+Ik heb 2 icons die ik hoef te gebruiken voor dit project:
+
+<img width="314" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/49844c1a-7501-4a93-9108-c9273168255f">
+
+## Drag and drop
+
+Ook heb ik een extra opdracht gekregen waarbij ik de de items in de to do list kan verplaatsten naar wens. Hij moet gedragged en gedropped kunnen worden op de juiste plek met een indicator die aangeeft waar je hem dropt:
+
+<img width="321" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/51c7e3bf-7864-418e-bf33-0a23891d77aa">
 
 # Bouwen
 
