@@ -164,9 +164,10 @@ In de Icon component heb ik ook een link gekregen waarmee ik straks de icons kan
 
 # Integreren
 
-## Pull request
->09-02-2024
+## Pull request Feature/11 setup nextjs project
+>09-02-2024 
 
+https://github.com/modous/Todo-challenge/pull/16
 Ik heb na het klaarzetten van mijn nextjs project een pull request gedaan. Ik heb hiervoor in de titel heel specifiek de ticket naam en nummer in gezet en zit daar ook de link naar mijn ticket in:
 
 <img width="947" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/a47933c6-d56b-4b6a-8fbe-f85cc62486ed">
@@ -175,7 +176,7 @@ Ik heb hierna een bericht gestuurd naar mijn buddy Jaer, die mij nog feedback he
 
 <img width="925" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/dca35dd2-f86a-4c39-88cc-51d9d8dcbfae">
 
-## Pull request
+## Pull request Feature/18 Create the folder layout for the components 
 >12-02-2024
 
 Ik heb nadat ik een soort layout had gemaakt om te kijken of dit de goede structuur is die ze bij Move ook hanteren, nog een pul request gedaan. Die ziet er als volgt uit:
