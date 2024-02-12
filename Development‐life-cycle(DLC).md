@@ -117,6 +117,19 @@ Voor dit component zijn er weer verschillende states die ik geschetst heb. De De
 
 <img width="296" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/26ec78a5-00d5-4a94-8387-2ba0acef1ac8">
 
+Voor het aanpassen van het input veld zijn er ook een paar states. De Default, Hover en Active state:
+
+<img width="340" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/54c7de01-3302-4f7b-b934-19970776bdd3">
+
+Bij de active state heb ik een lijstje met de requirements waaraan de state moet doen:
+
+<img width="328" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/e8cd4b56-8c84-4e18-868f-a75ef8cb846e">
+
+- Als je aan het bewerken bent en je drukt op enter, moet hij opslaan
+- Als je op escape drukt tijdens het bewerken moet hij je aanpassingen niet doorbrengen
+- Als je tab klikt terwijl je aan het aanpassen bent moet hij de aanpassingen opslaan
+- Als opslaan niet lukt dan moet hij de waarde resetten naar voorheen
+
 
 # Bouwen
 
