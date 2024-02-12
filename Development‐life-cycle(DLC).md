@@ -144,6 +144,7 @@ Ook heb ik een extra opdracht gekregen waarbij ik de de items in de to do list k
 
 ## Figma ontwerpen
 
+De link naar het Figma ontwerp: https://www.figma.com/file/RSkpovJvxbFqX2DNoqDiwA/Code-challenge?type=design&node-id=0-1&mode=design&t=SKXB1Xgjwm44I0Mb-0
 Dit zijn de ontwerpen die ik in Figma heb gekregen:
 
 De applicatie:
