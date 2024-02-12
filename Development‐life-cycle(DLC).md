@@ -56,6 +56,67 @@ Hierbij nog de link naar mijn projectboard: https://github.com/users/modous/proj
 
 
 # Ontwerpen
+>12-02-2024
+
+Ik heb voor de opdracht alle onderdelen van de applicatie geschetst:
+
+## Application
+
+Dit is de applicatie die ik moet gaan maken:
+
+<img width="251" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/c0a42b95-39ae-4815-8dd2-fd5321aa19e3">
+
+## Breakdown schets
+
+Hierbij een breakdown schets van de applicatie die ik moet gaan maken:
+
+<img width="387" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/8a50fc71-e029-4b26-a93e-7d8a7c88fbd3">
+
+## List component
+
+Ik heb voor de lijst component schetsen gemaakt voor de Loading, Empty en Filled state.
+
+Hierbij de Loading state waarbij je een draaiende icoontje ziet:
+
+<img width="228" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/207aec51-9e7c-41a4-b20e-9bb78daf65d2">
+
+De Empty state laat een lichtgrijze text zien met: "Create your first todo"
+
+<img width="330" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/320143e9-d433-4ff8-92c7-c21e4fa20cab">
+
+En de Filled state laat een lijstje zien met al je todo's die je hebt aangemaakt:
+
+<img width="288" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/07837df1-ac8b-4e6d-a938-2a0f26c5070c">
+
+
+## Input component
+
+De input component was vrij klein. Hiervoor heb ik alleen 3 states waarbij de input field elke keer veranderd. Het gaat om de Default state, Hover state en de Focus state:
+
+<img width="283" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/a5fb76e4-fa88-429e-8377-321e4046b266">
+
+Default state: input veld met de text:"Add a new skill" omringd door een grijze dunne border.
+
+Hover state: De grijze border is nu iets dikker geworden.
+
+Focus state: Wanneer het input veld gefocust is door een tab actie of muisklik dan krijgt deze input veld een blauwe dikke border.
+
+## Button component
+
+Voor de Button component heb ik weer een Default, Hover en Focus state waarbij ik ook nog verschillende grootes van het component heb geschetst waarvan ik zelf mag bepalen welke ik ga gebruiken. Dit geld ook voor de icoontjes:
+
+<img width="321" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/131d8385-b081-4206-b8f9-bde26607878e">
+
+<img width="217" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/4135bd94-6c0f-4701-87ff-18c06e20af7b">
+
+## ToDoItem component
+
+Voor dit component zijn er weer verschillende states die ik geschetst heb. De Default, Checked, Hover, Hover checkbox en Long text:
+
+<img width="326" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/b5568005-2ea1-4991-8ebd-e99b8ff631a7">
+
+<img width="296" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/26ec78a5-00d5-4a94-8387-2ba0acef1ac8">
+
 
 # Bouwen
 
