@@ -175,5 +175,20 @@ Ik heb hierna een bericht gestuurd naar mijn buddy Jaer, die mij nog feedback he
 
 <img width="925" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/dca35dd2-f86a-4c39-88cc-51d9d8dcbfae">
 
+## Pull request
+>12-02-2024
+
+Ik heb nadat ik een soort layout had gemaakt om te kijken of dit de goede structuur is die ze bij Move ook hanteren, nog een pul request gedaan. Die ziet er als volgt uit:
+
+https://github.com/modous/Todo-challenge/pull/19
+
+<img width="1327" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/8d5bf2ee-fead-489b-a299-663712d262a3">
+
+Ik heb echter feedback terug gekregen van een collega die mij de juiste structuur aanbood waarmee ik te werk zou kunnen gaan:
+
+<img width="970" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/0a769aca-66eb-416f-acdb-f9c8715ae60a">
+
+
+
 
 # Testen
