@@ -188,6 +188,14 @@ Ik heb echter feedback terug gekregen van een collega die mij de juiste structuu
 
 <img width="970" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/0a769aca-66eb-416f-acdb-f9c8715ae60a">
 
+Ik heb nog extra feedback gekregen wat ik kon fixen, hier een paar voorbeelden:
+
+<img width="915" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/64fcb1ad-d0b6-4513-b1ff-60cf0c6f3da9">
+
+Nadat ik alle feedback geresolved heb heb ik weer een bericht gestuurd naar Montaga via slack die hem nu wel goedkeurde. Dus kon ik de pull request mergen:
+
+<img width="939" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/ccfa71b9-f88b-460b-89b8-b5b0a8eb06ec">
+
 
 
 
