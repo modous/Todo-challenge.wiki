@@ -142,6 +142,23 @@ Ook heb ik een extra opdracht gekregen waarbij ik de de items in de to do list k
 
 <img width="321" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/51c7e3bf-7864-418e-bf33-0a23891d77aa">
 
+## Figma ontwerpen
+
+Dit zijn de ontwerpen die ik in Figma heb gekregen:
+
+De applicatie:
+
+<img width="549" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/45a035e0-d64b-4c2f-abf8-5d05160b8f9f">
+
+
+De componenten:
+
+<img width="808" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/0dc55363-1f47-4dcc-9a7b-2b3ac69f2f1d">
+
+<img width="931" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/53038596-246b-436d-a4ae-67aad576fe66">
+
+In de Icon component heb ik ook een link gekregen waarmee ik straks de icons kan ophalen.
+
 # Bouwen
 
 # Integreren
