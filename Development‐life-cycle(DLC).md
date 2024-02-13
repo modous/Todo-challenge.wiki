@@ -198,6 +198,52 @@ Nadat ik alle feedback geresolved heb heb ik weer een bericht gestuurd naar Mont
 <img width="939" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/ccfa71b9-f88b-460b-89b8-b5b0a8eb06ec">
 
 
+## Pull request Feature/7 fetch todo's from api endpoint 
+>13-02-2024
+
+Vandaag heb ik weer aan een ticket gewerkt en een pull request gedaan. Dit keer heb ik gewerkt aan het koppelen van de API met mijn project en het maken van de List component waarmee ik de lijst aan todo's laat zien. Zo ziet mijn pull request er uit:
+
+<img width="1347" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/fb5bbb7a-bfc2-488d-b37d-2a3f9249438e">
+
+Montaga heb ik weer de link van deze pull request gestuurd en heeft deze weer bekeken en feedback op gegeven:
+
+<img width="674" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/11cbaa83-7fc9-4f50-a3bd-a6f838b86afd">
+
+
+<img width="1154" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/224bc9aa-167b-4f31-ac04-e7beede5c015">
+
+Ik had een stray console.log in mijn page die weg kon. Maar ook gebruikte ik een manier van functies schrijven wat outdated en nu zelfs afgeraden wordt. Montaga vertelde mij toen wat de juiste manier was om dit te doen:
+
+```typescript
+interface MyComponentProps {
+  // props
+}
+
+function MyComponent({props}: MyComponentProps) {
+  // render logic 
+}
+```
+
+Ik heb dit uiteindelijk toegepast en mijn code zag er toen zo uit:
+
+```typescript
+interface ListProps {
+  data: TodoItem[];
+};
+
+function List({data}: ListProps){
+  //This is the Empty state. If the array that i get from the Api is empty i return a paragraph
+  if (data.length === 0) {
+    return (
+      <div className={Styles.emptyState}>
+        <p>Create your first todo</p>
+      </div>
+    );
+  }
+```
+
+Nadat ik alle comments had verwerkt kon ik de PR mergen.
+
 
 
 # Testen
