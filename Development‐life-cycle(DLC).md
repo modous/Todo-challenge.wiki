@@ -277,6 +277,85 @@ Omdat ik de global.css file aanroep in het layout document kan ik alle custom pr
 
 
 
+## feature/7 fetch todos from api endpoint
+>13-02-2024
+
+Voor deze ticket heb ik eerst de API geconnect op deze manier:
+
+```typescript
+async function getData() {
+  const result = await fetch(
+    "https://65c53ee5dae2304e92e41ae7.mockapi.io/api/todos/"
+  );
+  // The return value is *not* serialized
+  // You can return Date, Map, Set, etc.
+
+  if (!result.ok) {
+    // This will activate the closest `error.js` Error Boundary
+    throw new Error("Failed to fetch data");
+  }
+
+  return result.json();
+}
+```
+Ik fetch data van de API link die ik heb toegevoegd waarna ik een kleine if statement heb geschreven wat ervoor zorgt dat als het resultaat van de fetch "false" is hij een error message teruggeeft met: "Failed to fetch data".
+
+Als dit niet zo is krijg je de data terug in Json. 
+
+In mijn Home functie maak ik een variabele aan die data heet. Deze wacht op de data die hij ophaalt voordat hij verder gaat met de functie:
+
+```typescript
+export default async function Home() {
+  const data = await getData();
+ console.log(data)
+```
+
+Door een console.log(data) te doen nadat hij de data heeft opgehaald krijg je data terug in je terminal. Nu alleen nog tonen van de data.
+
+Ik heb een list component aangemaakt waar ik de lijst uit de api ga laten zien.
+
+Ik heb in mijn src folder een folder aangemaakt met de naam types. Hierin zit een type bestand waar ik al mijn type's ga definiëren:
+
+```typescript
+export type TodoItem = {
+    id: string;
+    title: string;
+  };
+  
+```
+
+Voor nu zit er alleen een TodoItem type in met een id die een string terug geeft en een titel die een string terug geeft. Deze exporteer ik en importeer ik in mijn list component.
+
+```typescript
+import { TodoItem } from "../../types/type";
+```
+
+Door middel van de code die ik hier gebruik maak ik een soort definitieve structuur van de props die ik meegeef(in dit geval: id:string en title:string):
+
+```typescript
+interface ListProps {
+  data: TodoItem[];
+};
+```
+
+Ik stop hier een array van alle TodoItems in data. Ik heb een functie gemaakt die checkt of data gelijk is aan 0. Als dit zo is dan geeft hij een paragraaf terug met text die zegt: "Create your first todo":
+
+```typescript
+function List({data}: ListProps){
+  //This is the Empty state. If the array that i get from the Api is empty i return a paragraph
+  if (data.length === 0) {
+    return (
+      <div className={Styles.emptyState}>
+        <p>Create your first todo</p>
+      </div>
+    );
+  }
+```
+
+CONTINUE HERE:::::::::::::::>>>>>>>>
+
+
+
 
 # Integreren
 
