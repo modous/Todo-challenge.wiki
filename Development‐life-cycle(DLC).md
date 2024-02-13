@@ -162,6 +162,122 @@ In de Icon component heb ik ook een link gekregen waarmee ik straks de icons kan
 
 # Bouwen
 
+## Project klaarzetten
+>09-02-2024
+
+Ik heb voor het opzetten van het project gebruik gemaakt van : 
+
+```
+npm install
+```
+
+```
+npx create-next-app@latest
+```
+
+
+ Hierna heb ik alle boilerplate code weggehaald om te kunnen beginnen aan mijn project:
+
+https://github.com/modous/Todo-challenge/pull/16
+
+
+
+## Feature/18 Create the folder layout for the components
+>12-02-2024
+
+Daarna ben ik begonnen aan het structureren van mijn folders en het klaarzetten van mijn layout page. Dit is hoe ik mijn folders heb gestructureerd:
+
+<img width="259" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/2e599d88-43e0-4d6a-96e8-ade6909ae78f">
+
+Ik gebruik de App router en geen pages. Het is op deze manier iets ingewikkelder maar dit is ook hoe ze te werk gaan binnen het bedrijf. Als er meerdere pagina's aangemaakt zouden moeten worden zouden er folders in de App map komen die functioneren als de nieuwe pagina.
+
+Ook heb ik op de page zelf alvast een H1 gemaakt met daaromheen een section en een main element:
+
+```typescript
+main className={styles.main}>
+        <section className={styles.todoSection}>
+          <h1 className={styles.h1}>Todo list</h1>
+        </section>
+      </main>
+```
+
+Hiernaast heb ik ook alvast wat globale custom property's klaargezet die ik straks kan gebruiken:
+
+```css
+:root{
+  --font-family: 'Inter', sans-serif;
+  --primary-color: #000000; 
+  --secondary-color: #6c757d; 
+  --background-color: #EBEBEB; 
+  --text-color: #343a40; 
+  --border-radius: 0.25rem; 
+  --box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  --border-color: rgba(128, 128, 128, 0.1);
+  --transition-duration: 0.3s;
+  --font-weight: 700;
+  --font-size: 40px;
+  --line-height: 48px; 
+}
+```
+
+
+
+
+
+
+
+Mijn Layout page ziet er als volgt uit:
+
+```typescript
+import type { Metadata } from "next";
+import { Inter } from "next/font/google";
+import "../styles/globals.css";
+
+
+export const metadata: Metadata = {
+  title: "Todo App",
+  description: "Make a Todo application in nextjs",
+};
+
+const inter = Inter({ subsets: ["latin"] });
+
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
+  return (
+    <html lang="en">
+      <body className={inter.className} >{children}</body>
+    </html>
+  );
+}
+```
+
+Ik importeer Metadata voor de titel en de descriptie van de applicatie, Inter voor de font die gevraagd werd in de opdracht maar ook importeer ik een global.css file waarin ik alle globale custom property's heb vastgesteld.
+
+Ik maak een variabele die ik de naam Inter geef en de font mee importeer uit google:
+
+```typescript
+const inter = Inter({ subsets: ["latin"] });
+```
+En ik geef de body een classname waar ik de Inter constant instop:
+
+```typescript
+return (
+    <html lang="en">
+      <body className={inter.className} >{children}</body>
+    </html>
+  );
+```
+
+in de body heb ik {children} staan daar komt alle content van alle pagina's
+
+Omdat ik de global.css file aanroep in het layout document kan ik alle custom property's gebruiken die op elke pagina staan.
+
+
+
+
 # Integreren
 
 ## Pull request Feature/11 setup nextjs project
@@ -242,7 +358,11 @@ function List({data}: ListProps){
   }
 ```
 
-Nadat ik alle comments had verwerkt kon ik de PR mergen.
+Nadat ik alle comments had verwerkt kon ik de PR mergen na nog een approval:
+
+<img width="342" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/869e1f51-8c90-4d27-9533-0ecb372ba7dc">
+
+
 
 
 
