@@ -367,6 +367,126 @@ return (
   );
 ```
 
+## Feature/8 Create TodoListItem component
+>14-02-2024
+
+vandaag heb ik gewerkte aan de TodoListitem component. Ik heb weer een interface gemaakt waar id en title in zitten. Ik roep deze interface aan: 
+
+```typescript
+ interface ITodoItem {
+   id: string;
+  title: string;
+}
+```
+
+die stop ik in Item:
+
+```typescript
+interface TodoItemProps {
+  item: ITodoItem;
+  children: React.ReactNode;
+}
+```
+
+ook heb ik children in de interface. Hierdoor maak ik de component straks herbruikbaar. Ik maak weer een nieuwe functie die TodoItem heet. waar ik children meegeef als prop:
+
+```typescript
+export default function TodoItem({ children }: TodoItemProps) {
+  return (
+    <li className={Styles.border}>
+      <Checkbox />
+      {children}
+    </li>
+  );
+}
+```
+
+Children is nu wat jij bepaald dat het is op de pagina waar je het gebruikt. Als voorbeeld gebruik ik hem in de list component: 
+
+```typescript
+return (
+    <ul className={Styles.ul}>
+      {data.map((item) => (      
+        <TodoItem item={item} key={item.id} >
+         {item.title}
+        </TodoItem>
+      ))}
+    </ul>
+  );
+```
+
+Zoals je ziet importeer ik de TodoItem component en zet ik de item er in en een key zodat elke list item uniek blijft. de {item.title} is de child en ik kan dit veranderen naar alle data die ik opgehaald wil zien worden. bijvoorbeeld als ik item.id doe krijg ik alle id's terug in een array. De data.map zorgt ervoor dat de item in de array elke keer weer door de functie gaat.
+
+
+Ook heb ik de checkbox component gemaakt. Die ziet er zo uit:
+
+```typescript
+"use client";
+
+import React, { useState } from "react";
+import Style from "./checkbox.module.css";
+
+
+export default function Checkbox() {
+  const [isChecked, setIsChecked] = useState(false);
+
+  const handleChange = () => {
+    setIsChecked((prev) => !prev);
+  };
+  const checkboxClass = isChecked ? Style.checked : Style.checkbox;
+
+  return (
+    <div>
+      <input
+        className={checkboxClass}
+        type="checkbox"
+        onChange={handleChange}
+      />
+    </div>
+  );
+};
+```
+
+Ik moet omdat ik een interactieve element maak in nextjs UseState gebruiken. Om UseState te gebruiken moet ik client side rendering gebruiken. In nextjs wordt automatisch server side rendering gebruikt. Om mijn component client side te runnen moet ik dit bovenin mijn component pagina zetten:
+
+```typescript
+"use client";
+```
+
+hier definieer ik of de checkbox gecheckt is of niet. Hij is eerst false, dus de box is niet gecheckt:
+
+```typescript
+ const [isChecked, setIsChecked] = useState(false);
+```
+
+Hiermee check ik of isChecked true is. Als hij true is dan krijgt hij andere styling. 
+
+```typescript
+const handleChange = () => {
+    setIsChecked((prev) => !prev);
+  };
+  const checkboxClass = isChecked ? Style.checked : Style.checkbox;
+
+```
+
+de checkboxClass is een one line if statement waarbij hij checkt of isChecked true is. Als dit zo is krijgt hij Style.checked als styling en anders Style.checkbox.
+
+
+daarna return ik een div met daarin een input element als type checkbox:
+
+```typescript
+return (
+    <div>
+      <input
+        className={checkboxClass}
+        type="checkbox"
+        onChange={handleChange}
+      />
+    </div>
+  );
+```
+
+de className geef ik als styling de variabele checkboxClass en heb ik een onChange die checkt of hij wel of niet gecheckt is.
 
 
 
