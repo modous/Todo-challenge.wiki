@@ -352,7 +352,20 @@ function List({data}: ListProps){
   }
 ```
 
-CONTINUE HERE:::::::::::::::>>>>>>>>
+Now all I have to do is return the data in a ul li giving every li a separate key:id and showing the title.
+
+```typescript
+return (
+    <ul className={Styles.ul}>
+      {data.map((item) => (
+        <li className={Styles.border} key={item.id}>
+          {item.title}
+          
+        </li> 
+      ))}
+    </ul>
+  );
+```
 
 
 
