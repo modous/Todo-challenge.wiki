@@ -515,6 +515,26 @@ Ik heb onderzocht wat de manieren zijn van het stylen van en weergeven van data,
 Ik ga gebruik maken van nummer 3. CSS methode CSS modules omdat dat de meest nette mannier is wat ook in de praktijk vaak wordt gebruikt.
 
 
+Ik heb ook gebruik gemaakt van React classnames. Dit is een manier om meerdere classes mee te geven aan bijvoorbeeld een div of span in nextjs. Ik heb hiervoor deze blog gelezen: https://medium.com/2359media/why-react-classnames-is-a-lifesaver-and-how-you-should-use-it-if-you-arent-already-b25a44ed5603
+
+In dit artikel vind je ook een sandbox waarbij er een voorbeeld code wordt getoond: https://codesandbox.io/p/sandbox/example-using-classnames-utility-hyuzb?file=%2Fsrc%2FApp.js%3A18%2C28-18%2C35&from-embed=
+
+Deze link heb ik gebruikt om de packages te installeren: https://www.npmjs.com/package/classnames
+
+Zo ziet het er uit:
+
+```typescript
+ <span
+        className={classnames("title", {
+          [styles.completed]: isChecked,
+        })}
+      >
+        {children}
+      </span>
+```
+
+Zo zie je dat "title" een naam van mijn class is en mijn completed class wordt toegepast wanneer isChecked true is.
+
 
 
 
