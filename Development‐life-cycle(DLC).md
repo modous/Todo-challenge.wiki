@@ -524,6 +524,9 @@ Deze link heb ik gebruikt om de packages te installeren: https://www.npmjs.com/p
 Zo ziet het er uit:
 
 ```typescript
+//import van packages
+import classnames from "classnames";
+
  <span
         className={classnames("title", {
           [styles.completed]: isChecked,
