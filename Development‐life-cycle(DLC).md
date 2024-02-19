@@ -490,6 +490,35 @@ de className geef ik als styling de variabele checkboxClass en heb ik een onChan
 
 
 
+## Feature/8 Create TodoListItem component
+>19-02-2024
+
+Ik heb onderzocht wat de manieren zijn van het stylen van en weergeven van data, ik heb hier een voorbeeld van hoe je de styling van een prullenbak icoontje kan laten zien wanneer deze gehovered wordt of niet:
+
+1. De JS methode: 
+
+```typescript
+ {isHovering ? <i>🗑️</i> : null}
+```
+2. CSS methode inline styling:
+
+```typescript
+<i style={{ visibility: isHovering ? "visible" : "hidden" }}>🗑️</i>
+```
+
+3. CSS methode CSS modules:
+
+```typescript
+<i className={isHovering ? Styles.visible : Styles.hidden}>🗑️</i>
+```
+
+Ik ga gebruik maken van nummer 3. CSS methode CSS modules omdat dat de meest nette mannier is wat ook in de praktijk vaak wordt gebruikt.
+
+
+
+
+
+
 # Integreren
 
 ## Pull request Feature/11 setup nextjs project
