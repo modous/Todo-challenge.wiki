@@ -539,6 +539,59 @@ import classnames from "classnames";
 Zo zie je dat "title" een naam van mijn class is en mijn completed class wordt toegepast wanneer isChecked true is.
 
 
+## Feature/8 Create TodoListItem component
+>20-02-2024
+
+Ik heb vandaag in plaats van de svg hardcoded in mijn styles te zetten gebruik gemaakt van een library die hem nu importeert.
+
+Dit heb ik op de volgende manier aangepakt:
+
+```typescript
+import { HiMiniTrash } from "react-icons/hi2";
+
+export function TrashIcon() {
+  return (
+    <button className={styles.button} type="button">
+      <HiMiniTrash className={styles.icon}/>
+    </button>
+  );
+}
+```
+Ik heb react-icons als package eerst geïnstalleerd en daarna geïmporteerd door middel van de code overnemen van deze website. Je klikt hier een icon aan waarna je de juiste import syntax krijgt: https://react-icons.github.io/react-icons/search/#q=hitrash
+
+<img width="582" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/98db0900-9a3d-468f-8618-1d82d6fae6f8">
+
+Ook heb ik alle export defaults weggehaald omdat het dan meer overzichtelijker en duidelijker is waar welke component vandaan komt.
+
+Als voorbeeld heb ik hier de checkbox component: 
+
+```typescript
+export function Checkbox({ checked, onChange }: CheckboxProps) {
+  const checkboxClass = checked ? styles.checked : styles.checkbox;
+
+  return (
+    <div>
+      <input
+        className={checkboxClass}
+        type="checkbox"
+        checked={checked}
+        onChange={() => onChange(!checked)}
+      />
+    </div>
+  );
+}
+```
+
+Zoals je ziet doe ik alleen export function. Om deze functie te gebruiken als component in een andere file importeer ik hem nu zo:
+
+```typescript
+import { Checkbox } from "../checkbox/Checkbox";
+```
+
+Ik ben nu geforceerd om de zelfde functie naam te gebruiken als die in checkbox zit: Checkbox. Als je wel gebruik maakt van export default dan mag je als import zelf een naam verzinnen en dan werkt het ook. Alleen krijg je dan het probleem dat je wellicht je component naam niet duidelijk opschrijft waardoor het soms onduidelijk wordt wat je component precies is of doet.
+
+
+
 
 
 
