@@ -591,6 +591,137 @@ import { Checkbox } from "../checkbox/Checkbox";
 Ik ben nu geforceerd om de zelfde functie naam te gebruiken als die in checkbox zit: Checkbox. Als je wel gebruik maakt van export default dan mag je als import zelf een naam verzinnen en dan werkt het ook. Alleen krijg je dan het probleem dat je wellicht je component naam niet duidelijk opschrijft waardoor het soms onduidelijk wordt wat je component precies is of doet.
 
 
+Ook heb ik gewerkt aan het aanpassen van de titel. Daarvoor heb ik deze regel code gebruikt:
+
+```typescript
+interface TodoItemProps {
+  item: ITodoItem;
+  children: React.ReactNode;
+  onTextChange: (text: string) => void;
+}
+
+export function TodoItem({ item, onTextChange }: TodoItemProps) {
+  const [isChecked, setIsChecked] = useState(item.completed);
+  const [editTitle, setEditTitle] = useState(item.title);
+
+```
+Ik maak hier een const aan die editTitle heet maar ook een functie die setEditTitle heet. Deze functie past de variabele elke keer aan. In editTitle zit useState die ik import uit react die ik de waarde item.title meegeef. item is de prop die ik meegeef in de TodoItem functie. Maar omdat ik alleen de titel wil laten zien die in item zit doe ik dus item.title . 
+
+Ik heb in mijn interface een functie aangemaakt die onTextChange heet met de parameter text die een string terugverwacht en niks teruggeeft(void):
+
+```typescript
+interface TodoItemProps {
+  item: ITodoItem;
+  children: React.ReactNode;
+  onTextChange: (text: string) => void;
+}
+```
+
+Met de volgende functie zorg ik ervoor dat je dingen kan typen in het veld:
+
+```typescript
+const handleTextChange = (e: React.ChangeEvent<HTMLInputElement>) => {
+    setEditTitle(e.target.value);
+  };
+```
+
+In mijn input element doe ik dan onChange={handleTextChange} waardoor hij de functie uitvoert wanneer je iets veranderd in het input element:
+
+```typescript
+ <input
+          autoFocus
+          className={classnames({
+            [styles.completed]: isChecked,
+            [styles.title]: true,
+          })}
+          onClick={() => setIsEditing(true)}
+          onBlur={handleSave}
+          onChange={handleTextChange}
+          value={editTitle}
+          onKeyDown={handleKeyPress}
+        ></input>
+```
+Ook heb ik een variabele isEditing aangemaakt die checkt of je aan het editen bent ofniet:
+
+```typescript
+ const [isEditing, setIsEditing] = useState(false);
+```
+Als value geef je in de input element editTitle aan die dus door setEditTitle elke keer veranderd wordt:
+
+```typescript
+ value={editTitle}
+```
+
+Hiermee kunnen we ook gelijk regelen dat wat je intypt in het input element ook daadwerkelijk opslaat wanneer je klaar bent. Ik heb hiervoor weer een aparte variabele aangemaakt die handleSave heet en die ziet er zo uit:
+
+```typescript
+const handleSave = () => {
+    onTextChange(editTitle);
+    setIsEditing(false);
+  };
+```
+
+De onTextChange waar dus de geüpdate tekst in zit(editTitle) en eindigt met setIsEditing die op 'false' wordt gezet. Hierdoor ga je uit de edit state. Waar ik deze functie aanroep is in de input element waar ik onBlur={handleSave} doe:
+
+```typescript
+ <input
+          autoFocus
+          className={classnames({
+            [styles.completed]: isChecked,
+            [styles.title]: true,
+          })}
+          onClick={() => setIsEditing(true)}
+          onBlur={handleSave}
+          onChange={handleTextChange}
+          value={editTitle}
+          onKeyDown={handleKeyPress}
+        ></input>
+```
+nu elke keer wanneer er op tab wordt gedrukt of ik ga of buiten het veld klik dan voert hij de functie uit en slaat hij dus op wat ik neergezet had.
+
+Ook heb ik een snelle if statement gedaan waarbij hij checkt of ik in de edit state zit of niet. Zo toont hij de span met daarin de aangepaste  title die ik voor nu nog niet uit de API haal omdat ik daar nog niks update, voor nu lokaal dus. En als de edit state op true is dan wordt de tekst een input element waarbij ik dus de titel in kan gaan aanpassen:
+
+```typescript
+ {isEditing ? (
+        <input
+          autoFocus
+          className={classnames({
+            [styles.completed]: isChecked,
+            [styles.title]: true,
+          })}
+          onClick={() => setIsEditing(true)}
+          onBlur={handleSave}
+          onChange={handleTextChange}
+          value={editTitle}
+          onKeyDown={handleKeyPress}
+        ></input>
+      ) : (
+        <span
+          className={classnames({
+            [styles.completed]: isChecked,
+            [styles.spanTitle]: true,
+          })}
+          onClick={() => setIsEditing(true)}
+        >
+          {editTitle}
+        </span>
+      )}
+```
+
+en de handle on pressing enter: 
+```typescript
+ // Function to handle pressing Enter key
+  const handleKeyPress = (e: React.KeyboardEvent<HTMLInputElement>) => {
+    if (e.key === "Enter") {
+      handleSave();
+    }
+  };
+```
+
+
+
+
+
 
 
 
