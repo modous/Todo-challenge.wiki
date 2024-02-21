@@ -743,6 +743,14 @@ const handleCancel = () => {
 Ik zorg er hier voor dat de setEditTitle(de titel die ik dus zojuist hebt aangepast) de item.title wordt(die in de api staat) Hierdoor wordt voordat je data opslaat in de api de oude api titel gerenderd en wordt de setEditing op false gezet waardoor je uit de edit mode gaat. Dus zie je uiteindelijk weer de oude data die er in stond.
 
 
+Verder heb ik css reset toegevoegd. Hiermee zorg ik dat alle standaard css van de browser wordt overschreven zodat we geen diversiteit hebben wanneer we de applicatie openen op een andere browser. 
+
+Ik gebruik hierbij deze link: https://meyerweb.com/eric/tools/css/reset/
+
+Ik maak hiervoor een nieuwe css file aan die ik reset.css noem en importeer in mijn global.css:
+
+<img width="175" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/15588645-4d1a-4ecf-9cf0-d723e19ba72b">
+
 
 
 
