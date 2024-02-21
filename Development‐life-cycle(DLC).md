@@ -763,8 +763,44 @@ interface ButtonProps extends ComponentProps<"button"> {
   icon?: React.ReactNode;
 }
 ```
+Zoals je ziet zitten er maar 2 types in, size en icon. Beide hebben een vraagteken ervoor, dit betekend dat ze conditional zijn. Met andere woorden je mag er voor kiezen of je ze gebruikt of niet. Door extends ComponentProps<"button"> te doen importeert hij eigenlijk alle props die een normale button element zou kunnen hebben in de ButtonProps interface zo hoef ik niet alle types zelf te definiëren. 
 
+Dit is mijn Button functie die ik exporteer:
 
+export function Button({
+  children,
+  type = "button" ,
+  size = "md",
+  icon,
+  className,
+  ...props
+}: ButtonProps) {
+  return (
+    <button
+      className={classnames("button", type, size, className)}
+      {...props}
+    >
+      {icon}
+      {children}
+    </button>
+  );
+}
+
+Als je goed naar mijn props kijkt dan zie je op het eind: ...props staan. Dit zorgt ervoor dat alle props die ervoor komen worden opgeslagen in props. Als je dan in mijn return kijkt in button. Dan zie je dat ik classnames gebruik en daarna {...props} dit zorgt ervoor dat alle overige property's die dus nog niet genoemd zijn ook worden meegegeven in button. 
+
+Hier nog een voorbeeld voor hoe je ...props nog meer kan gebruiken: 
+
+```typescript
+const test = {
+  name: "asd",
+  age: 132,
+  city: "amsterdam"
+}
+
+const {name, ...other} =
+```
+
+Zoals je ziet wordt name wel in de const genoemd maar zijn age en city in other. Dit wordt blijkbaar ook veel gebruikt door frontenders.
 
 
 
