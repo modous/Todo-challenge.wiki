@@ -752,6 +752,18 @@ Ik maak hiervoor een nieuwe css file aan die ik reset.css noem en importeer in m
 <img width="175" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/15588645-4d1a-4ecf-9cf0-d723e19ba72b">
 
 
+## Feature/9 Create button component
+>21-02-2024
+
+Voor het maken van de button component ben ik eerst begonnen met het definiëren van de types. Dit deed ik in een interface zo zag hij er uit:
+
+```typescript
+interface ButtonProps extends ComponentProps<"button"> {
+  size?: "sm" | "md" | "lg";
+  icon?: React.ReactNode;
+}
+```
+
 
 
 
