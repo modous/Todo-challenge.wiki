@@ -841,6 +841,19 @@ Nadat ik alle comments had verwerkt kon ik de PR mergen na nog een approval:
 <img width="342" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/869e1f51-8c90-4d27-9533-0ecb372ba7dc">
 
 
+## Pull request Feature/8 create todoListItem component
+>21-02-2024
+
+Voor deze pull request heb ik aan meerdere dingen gewerkt. Ik heb namelijk gewerkt aan het maken van de complete state, de juiste styling toegepast uit Figma, gebruik gemaakt van React classnames, De trash icon alleen laten zien wanneer je over de hele container hovered, toegevoegd dat je de tekst kan aanpassen en dat hij opslaat wanneer je op enter of tab drukt, dat je de edit cancelled wanneer je op escape drukt, gebruik gemaakt van een library om mijn icon op te halen en nog wat andere toepassingen. 
+
+Hier is een link naar mijn Pull request: https://github.com/modous/Todo-challenge/pull/22
+
+Zo ziet mijn PR er uit:
+
+<img width="1297" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/102c9e01-fe2a-4e5b-9c94-8e966c14b0f9">
+
+
+Maar tijdens deze pull request heeft Jaer vaak tussendoor naar mijn code gekeken en mij persoonlijk feedback gegeven in plaats van via de PR. En daarom zal er weinig of zelfs geen feedback over zijn om in de PR te zetten.
 
 
 
