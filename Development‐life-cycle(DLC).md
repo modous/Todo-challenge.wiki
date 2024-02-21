@@ -718,7 +718,29 @@ en de handle on pressing enter:
   };
 ```
 
+## Feature/8 Create TodoListItem component
+>21-02-2024
 
+Als laatst heb ik een functie gemaakt die ervoor zorgt dat wanneer je escape klikt de handleCancel functie wordt uitgevoerd:
+
+```typescript
+ // function to cancel when pressing escape
+  const handleKeyEscape = (e: React.KeyboardEvent<HTMLInputElement>) => {
+    if (e.key === "Escape") {
+      handleCancel();
+    }
+  };
+```
+ 
+ik doe precies hetzelfde als bij het klikken van de enter knop. Hierna heb ik de handleCancel functie aangemaakt:
+
+```typescript
+const handleCancel = () => {
+    setEditTitle(item.title);
+    setIsEditing(false);
+  };
+```
+Ik zorg er hier voor dat de setEditTitle(de titel die ik dus zojuist hebt aangepast) de item.title wordt(die in de api staat) Hierdoor wordt voordat je data opslaat in de api de oude api titel gerenderd en wordt de setEditing op false gezet waardoor je uit de edit mode gaat. Dus zie je uiteindelijk weer de oude data die er in stond.
 
 
 
