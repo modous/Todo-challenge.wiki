@@ -802,6 +802,46 @@ const {name, ...other} =
 
 Zoals je ziet wordt name wel in de const genoemd maar zijn age en city in other. Dit wordt blijkbaar ook veel gebruikt door frontenders.
 
+## Feature/9 Create button component
+>22-02-2024
+
+Vandaag heb ik gewerkt aan de classnames en de verschillende styling van de button property's:
+
+```typescript
+ <button
+      className={classnames(
+        styles.button,
+        {
+          [styles.primary]: variant === "primary",
+          [styles.secondary]: variant === "secondary",
+          [styles.sm]: size === "sm",
+          [styles.md]: size === "md",
+          [styles.lg]: size === "lg",
+        },
+        className
+      )}
+      type={type}
+      {...props}
+    >
+```
+
+Door elke variant en size een andere styling te geven hoef je alleen nog maar in het ophalen van de component aan te geven welke variant of size je wilt hebben. Hier heb ik dat gebruikt in mijn TodoItem component waar ik de button dus importeer en de juiste waarde geef die ik wil hebben: 
+
+```typescript
+ <Button
+        className={classnames({
+          [styles.deleteButton]: true,
+        })}
+        type="button"
+        variant="secondary"
+        size="md"
+      >
+        <HiMiniTrash className={styles.icon} />
+      </Button>
+```
+
+Zo kan ik kiezen welke variant of size ik wil. In mijn button css heb ik dit allemaal gedefinieerd.
+
 
 
 # Integreren
