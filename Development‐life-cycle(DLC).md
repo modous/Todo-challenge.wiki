@@ -844,6 +844,27 @@ Zo kan ik kiezen welke variant of size ik wil. In mijn button css heb ik dit all
 
 
 
+## Feature/10 Create input component
+>22-02-2024
+
+Ook werkte ik vandaag aan mijn input component. Daarvoor heb ik weer eerst een interface gemaakt voor alle default html elementen die een input type bevatten:
+
+```typescript
+import { ComponentProps } from "react";
+import styles from "./Index.module.css";
+
+interface IInputProps extends ComponentProps<"input"> {
+  value?: string;
+  type?: "text" | "checkbox";
+}
+
+export function Input({ value, onChange, type, ...props }: IInputProps) {
+  return <input type={type} {...props}></input>;
+}
+```
+
+Daarna ben ik de Input functie gaan schrijven waarbij ik alle props die ik nodig heb definieer. En return ik de input met de type en alle waarden die ik nodig zou moeten hebben. Ik heb value en type weer optioneel gemaakt omdat dit niet overal verplicht is.
+
 # Integreren
 
 ## Pull request Feature/11 setup nextjs project
