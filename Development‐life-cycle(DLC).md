@@ -964,6 +964,20 @@ Zo ziet mijn PR er uit:
 
 Maar tijdens deze pull request heeft Jaer vaak tussendoor naar mijn code gekeken en mij persoonlijk feedback gegeven in plaats van via de PR. En daarom zal er weinig of zelfs geen feedback over zijn om in de PR te zetten.
 
+## Pull request Feature/8 create button component
+>23-02-2024
+
+Ik had een pull request gedaan en die is weer door Montaga nagekeken. Ze heeft feedback op mijn code gegeven en dat heb ik ook toegepast. Zo ziet mijn pull request er uit: 
+
+<img width="1307" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/15d1fdbb-a5f1-4b1d-984a-20f30e749bda">
+
+Hier een voorbeeld van de feedback die ik op mijn code gekregen heb:
+
+<img width="997" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/968637ed-7828-47f1-8e49-ce4eb9ab3bd5">
+
+Nadat ik de code heb aangepast heb ik op "resolve conversation" kunnen drukken en ben ik zo elke feedback langsgegaan. Nadat ik alles heb toegepast heb ik Montaga weer de PR laten nalopen en kon daarna mergen.
+
+
 
 
 # Testen
