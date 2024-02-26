@@ -865,6 +865,53 @@ export function Input({ value, onChange, type, ...props }: IInputProps) {
 
 Daarna ben ik de Input functie gaan schrijven waarbij ik alle props die ik nodig heb definieer. En return ik de input met de type en alle waarden die ik nodig zou moeten hebben. Ik heb value en type weer optioneel gemaakt omdat dit niet overal verplicht is.
 
+## Feature/10 Create input component
+>26-02-2024
+
+Vandaag heb ik de input component compleet gemaakt door de button en de placeholder toe te voegen. Ik heb de design uit Figma overgenomen en geïmplementeerd in mijn project. En heb daarna een pull request gedaan. Ook heeft Jaer me verteld hoe ik met een handige manier specifieke styling kan geven aan bepaalde elementen. Zo heb ik als voorbeeld iconOnly waarbij alleen het icoontje getoond wordt en niet nog extra text. Dit doe ik zo: 
+
+```typescript
+<button
+      className={classnames(
+        styles.button,
+        {
+          [styles.primary]: variant === "primary",
+          [styles.secondary]: variant === "secondary",
+          [styles.sm]: size === "sm",
+          [styles.lg]: size === "lg",
+          [styles.iconOnly]: icon && !children,
+        },
+        className
+      )}
+      type={type}
+      {...props}
+    >
+      {icon}
+      {children}
+    </button>
+```
+
+Zoals je ziet heb ik een style met iconOnly waarbij er staat als icon er is en children er niet zien dan past hij de iconOnly style toe waarbij ik alleen een bepaalde padding meegeef. In de button zijn alle props optioneel en kan daarom kiezen welke props ik wel en niet gebruik als component.
+
+Verder heb ik ook de icon prop gebruikt op deze manier:
+
+```typescript
+<Button
+        className={classnames({
+          [styles.deleteButton]: true,
+        })}
+        type="button"
+        size="sm"
+        variant="secondary"
+        icon={<HiMiniTrash />}
+      />
+    </div>
+```
+
+Hier stop ik de icon die ik importeer direct in mijn icon prop in plaats van als child in de button. Scheelt code en maakt het overzichtelijker.
+
+
+
 # Integreren
 
 ## Pull request Feature/11 setup nextjs project
