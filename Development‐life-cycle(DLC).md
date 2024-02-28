@@ -911,6 +911,41 @@ Verder heb ik ook de icon prop gebruikt op deze manier:
 Hier stop ik de icon die ik importeer direct in mijn icon prop in plaats van als child in de button. Scheelt code en maakt het overzichtelijker.
 
 
+## Feature/10 Create input component
+>28-02-2024
+
+Ik heb voor mijn checkbox de styling veranderd. Ik ga namelijk nu alleen de styling van de checkbox mee maar zou hem in een andere component niet verder kunnen veranderen. Mijn input ziet er nu zo uit: 
+
+```typescript
+ export function Checkbox({
+  className,
+  onChange,
+  onCheckedChange,
+  ...props
+}: ICheckboxProps) {
+  const handleChange = (event: ChangeEvent<HTMLInputElement>) => {
+    onChange?.(event);
+    onCheckedChange?.(event.target.checked);
+  };
+  return (
+    <input
+      {...props}
+      className={classnames(styles.checkbox, className)}
+      type="checkbox"
+      onChange={handleChange}
+    />
+  );
+}
+```
+
+Ik heb className als prop meegegeven waardoor hij nu  de checkbox styling pakt maar ook de overige className die je in een component gebruikt om de checkbox te stylen. Hij overwrite zo de standaard checkbox styling die ik meegeef.
+
+Een button krijgt de styling niet automatisch mee die je aangeeft in de layout omdat buttons hun eigen standaardstijling hebben van de browser. Dus moet je specifiek in die button ook aangeven dat je bepaalde styling wilt gebruiken als bijvoorbeeld de font family.
+
+
+
+
+
 
 # Integreren
 
