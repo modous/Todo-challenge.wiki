@@ -2,7 +2,7 @@
 
 link to document: https://moveagency.atlassian.net/wiki/spaces/MOVE/pages/3895033860/28+02+2024
 
-## Smarter menus: <ul> vs <menu> 
+## Smarter menu's: ul vs menu 
 
 While the <ul> is intended for a list of display items, it is not best suited to interactive elements such as buttons. 
 
