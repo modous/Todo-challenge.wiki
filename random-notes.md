@@ -4,7 +4,7 @@ link to document: https://moveagency.atlassian.net/wiki/spaces/MOVE/pages/389503
 
 ## Smarter menu's: ul vs menu 
 
-While the <ul> is intended for a list of display items, it is not best suited to interactive elements such as buttons. 
+While the ul is intended for a list of display items, it is not best suited to interactive elements such as buttons. 
 
 ```typescript
 <menu role="menu">
@@ -15,7 +15,7 @@ While the <ul> is intended for a list of display items, it is not best suited to
   <li><a href="#" role="menuitem">Officiis.</a></li>
 </menu>
 ```
-A menu holds a set of actions, which would be triggered by <button> elements inside of them. Other than that, the <menu> element acts no different to a usual list of items <ul>. As browser adoption improves it may help assistive technologies find these interactive elements more easily.
+A menu holds a set of actions, which would be triggered by <button> elements inside of them. Other than that, the menu element acts no different to a usual list of items ul. As browser adoption improves it may help assistive technologies find these interactive elements more easily.
 
 Screen readers, by default, don’t recognise it as a menu and only narrates it as a list of elements. To improve the accessibility further, we need to add aria roles to the menu.
 
@@ -36,12 +36,12 @@ To specify details that the user can open and close on demand (such as accordion
 
 </details>
 ```
-This makes it clear to both users and search engines that the content within <details> is supplementary and can be expanded or collapsed.
+This makes it clear to both users and search engines that the content within details is supplementary and can be expanded or collapsed.
 
 
 ## <datalist> 
 
-Provides an autocomplete interface for <input> elements. Each list contains a set of <option> elements that have an associated value. When linked to an <input> using the “list” attribute, it can provide a drop-down list or even display suggestions as the user types.
+Provides an autocomplete interface for input elements. Each list contains a set of option elements that have an associated value. When linked to an input using the “list” attribute, it can provide a drop-down list or even display suggestions as the user types.
 
 ```typescript
 <label for="ice-cream-choice">Choose a flavor:</label>
@@ -65,5 +65,7 @@ Provides an autocomplete interface for <input> elements. Each list contains a se
 
  ## <progress>: For displaying the progress of a task 
 
+```typescript
 <label htmlFor="file">File progress:</label>
 <progress id="file" max="100" value="70"></progress>
+```
