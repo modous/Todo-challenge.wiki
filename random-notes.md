@@ -19,7 +19,7 @@ A menu holds a set of actions, which would be triggered by <button> elements ins
 
 Screen readers, by default, don’t recognise it as a menu and only narrates it as a list of elements. To improve the accessibility further, we need to add aria roles to the menu.
 
-More info here: [[<menu>: The Menu element - HTML: HyperText Markup Language | MDN](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/menu)](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/menu)
+More info here: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/menu
 
 
 
