@@ -1,5 +1,7 @@
 # Montaga presenting annual code meeting
 
+link to document: https://moveagency.atlassian.net/wiki/spaces/MOVE/pages/3895033860/28+02+2024
+
 ## Smarter menus: <ul> vs <menu> 
 
 While the <ul> is intended for a list of display items, it is not best suited to interactive elements such as buttons. 
@@ -63,3 +65,5 @@ Provides an autocomplete interface for <input> elements. Each list contains a se
 
  ## <progress>: For displaying the progress of a task 
 
+<label htmlFor="file">File progress:</label>
+<progress id="file" max="100" value="70"></progress>
