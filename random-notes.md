@@ -1,17 +1,65 @@
 # Montaga presenting annual code meeting
 
-## menu
+## Smarter menus: <ul> vs <menu> 
 
-Use menu instead of ul for better semantix
+While the <ul> is intended for a list of display items, it is not best suited to interactive elements such as buttons. 
 
-## details
+```typescript
+<menu role="menu">
+  <li><a href="#" role="menuitem">Lorem.</a></li>
+  <li><a href="#" role="menuitem">Numquam.</a></li>
+  <li><a href="#" role="menuitem">Modi!</a></li>
+  <li><a href="#" role="menuitem">Adipisci.</a></li>
+  <li><a href="#" role="menuitem">Officiis.</a></li>
+</menu>
+```
+A menu holds a set of actions, which would be triggered by <button> elements inside of them. Other than that, the <menu> element acts no different to a usual list of items <ul>. As browser adoption improves it may help assistive technologies find these interactive elements more easily.
 
-use <details> for accordions(automatically open and close and can style hover u want + good accessibility.
+Screen readers, by default, don’t recognise it as a menu and only narrates it as a list of elements. To improve the accessibility further, we need to add aria roles to the menu.
 
-## Autocomplete
+More info here: [[<menu>: The Menu element - HTML: HyperText Markup Language | MDN](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/menu)](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/menu)
 
-use autocomplete datalist for good accessible autocomplete
 
-datalists 
 
- ## progress
+## <details> & <summary> 
+
+To specify details that the user can open and close on demand (such as accordions):
+
+```typescript
+<details>
+
+<summary>Title</summary>
+
+<p>Paragraph</p>
+
+</details>
+```
+This makes it clear to both users and search engines that the content within <details> is supplementary and can be expanded or collapsed.
+
+
+## <datalist> 
+
+Provides an autocomplete interface for <input> elements. Each list contains a set of <option> elements that have an associated value. When linked to an <input> using the “list” attribute, it can provide a drop-down list or even display suggestions as the user types.
+
+```typescript
+<label for="ice-cream-choice">Choose a flavor:</label>
+
+<input list="ice-cream-flavors" id="ice-cream-choice" name="ice-cream-choice" />
+
+<datalist id="ice-cream-flavors">
+
+<option value="Chocolate"></option>
+
+<option value="Coconut"></option>
+
+<option value="Mint"></option>
+
+<option value="Strawberry"></option>
+
+<option value="Vanilla"></option>
+
+</datalist>
+```
+
+ ## <progress>: For displaying the progress of a task 
+
