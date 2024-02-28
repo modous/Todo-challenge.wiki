@@ -23,7 +23,7 @@ More info here: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/menu
 
 
 
-## <details> & <summary> 
+## details & summary 
 
 To specify details that the user can open and close on demand (such as accordions):
 
@@ -39,7 +39,7 @@ To specify details that the user can open and close on demand (such as accordion
 This makes it clear to both users and search engines that the content within details is supplementary and can be expanded or collapsed.
 
 
-## <datalist> 
+## datalist 
 
 Provides an autocomplete interface for input elements. Each list contains a set of option elements that have an associated value. When linked to an input using the “list” attribute, it can provide a drop-down list or even display suggestions as the user types.
 
@@ -63,7 +63,7 @@ Provides an autocomplete interface for input elements. Each list contains a set 
 </datalist>
 ```
 
- ## <progress>: For displaying the progress of a task 
+ ## progress: For displaying the progress of a task 
 
 ```typescript
 <label htmlFor="file">File progress:</label>
