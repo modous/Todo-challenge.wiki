@@ -942,6 +942,106 @@ Ik heb className als prop meegegeven waardoor hij nu  de checkbox styling pakt m
 
 Een button krijgt de styling niet automatisch mee die je aangeeft in de layout omdat buttons hun eigen standaardstijling hebben van de browser. Dus moet je specifiek in die button ook aangeven dat je bepaalde styling wilt gebruiken als bijvoorbeeld de font family.
 
+## Feature/4 allow user to complete a todo
+>06-03-2024
+
+Om de api up te daten moest ik een nieuwe functie aanmaken die updateData heet. Ook heb ik eerst de API URL in een variabele gestopt zodat ik hem makkelijker kan aanpassen in de toekomst als de url bijvoorbeeld veranderd. Zo ziet de API URL er uit:
+
+```typescript
+const API_URL = "https://65c53ee5dae2304e92e41ae7.mockapi.io/api/todos/";
+```
+
+Het bedrijf Move heeft als code conventie dat alle constanten die niet veranderen met full caps geschreven worden. 
+
+hierbij de updateData functie: 
+
+```typescript
+async function updateData(todoID: number, data: any) {
+  try {
+    const response = await fetch(API_URL + `${todoID}`, {
+      method: "PUT",
+      headers: {
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify(data),
+    });
+
+    const result = await response.json();
+    return result;
+  } catch (error) {
+    console.error("Error:", error);
+  }
+}
+```
+
+ik heb 2 argumenten meegegeven in de functie: todoID met type number en data met type any. Ik zorg aan de hand van de todoID ervoor dat elke object in de API een bepaalde id meekrijgt. Hierdoor kunnen we specifieke data veranderen in de API. Met data:any zorgen we ervoor dat alle data in de api wordt opgehaald als json string:
+
+```typescript
+body: JSON.stringify(data),
+```
+waarna we de response afwachten die in json wordt weergeven en hem in de nieuwe variabele 'result' stoppen: 
+
+```typescript
+const result = await response.json();
+```
+
+en we de result daarna returnen:
+
+```typescript
+return result
+```
+
+Bij de getData functie hoefden wij geen method: "GET" in de fetch te stoppen omdat hij GET standaard meegeeft. Bij de updateData functie moeten wij niet iets ophalen maar iets invoegen. Daarom gebruiken wij Method: "PUT". 
+
+Als er wat mis gaat bij het fetchen van de API dan is er een Catch die dit opvangt waarbij je de error message terugkrijgt in de console: 
+
+```typescript
+catch (error) {
+    console.error("Error:", error);
+  }
+```
+
+Verder heb ik gewerkt met useState. Dit is een React Hook waarbij je de state van functionele component kan aanpassen. Dit is hoe het werkt: 
+
+<img width="732" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/849681d7-4a11-47d7-842e-3b5c51d6969b">
+
+Dit is hoe ik het heb aangepakt: 
+
+```typescript
+export default function Home() {
+  const [todos, setTodos] = useState<ITodoItem[]>([]);
+```
+
+zoals je ziet heb ik een useState waarbij ik een const todos heb en een functie setTodos waarmee ik deze const kan aanpassen. Ik gebruik de interface ITodoItem[] waarmee ik alle data uit de API ophaal. Zo ziet de interface er uit: 
+
+```typescript
+interface ITodoItem {
+  id: number;
+  title: string;
+  completed: boolean;
+  createdAt: string;
+}
+```
+Hierna heb ik in mijn home functie een handleTodoChange functie aangemaakt die ervoor zorgt dat als als er iets veranderd hij dan ook update in de browser(client side). 
+
+```typescript
+const handleTodoChange = async (id: number, state: ITodoItem) => {
+    const newData = await updateData(id, state);
+    setTodos((todos) => todos.map((todo) => (todo.id === id ? newData : todo)));
+  };
+```
+
+Ik geef 2 argumenten mee in deze functie: id:number en state:ITodoItem. Deze parameters zet ik in de updateData functie.
+Deze functie is asynchroon waardoor hij dus op zichzelf werkt en ik de await kan gebruiken om te wachten tot updateData in is geladen, die ik daarna weer in een nieuwe variabele stop die newData heet. 
+
+Hierna gebruik ik weer de setTodos functie die de lijst met todos ophaalt. Hij returned dan weer de todos met .map waarmee hij door elke todo gaat en checkt of de todo.id hetzelfde is als de id en laat dan newData zien en anders de oude todo lijst.
+
+Als laatst geven we de todos van useState mee als data aan de TodoList component en geven we handleTodoChange mee aan de prop onTodoChange:
+
+```typescript
+<TodoList data={todos} onTodoChange={handleTodoChange} />
+```
+
 
 
 
