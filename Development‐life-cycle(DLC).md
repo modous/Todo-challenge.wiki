@@ -1042,6 +1042,16 @@ Als laatst geven we de todos van useState mee als data aan de TodoList component
 <TodoList data={todos} onTodoChange={handleTodoChange} />
 ```
 
+om te regelen dat als het input veld leeg is bij het wijzigen van de titel hij niet leeg opslaat heb ik deze regel code in de handleTodoChange functie gestopt:
+
+```typescript
+ if (state.title.trim() === "") {
+      // If the title is empty, return without updating the todo
+      return;
+    }
+```
+hij kijkt of de titel gelijk is aan een lege string door trim zorgt hij er ook voor dat alle spaties ook weg worden gehaald zodat hij niet alleen een spatie teruggeeft.
+
 
 
 
