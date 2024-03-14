@@ -22,7 +22,7 @@ Bijvoorbeeld:
 ```
 
 ## CSS Custom properties
-We willen ons zelf binnen CSS zo min mogelijk herhalen. Daarom gebruik ik custom properties voor onder meer: Kleur, Eenheden en eventueel schaduw. De custom properties schrijf ik als volgt:
+We willen ons zelf binnen CSS zo min mogelijk herhalen. Daarom gebruik ik custom properties voor onder meer: Kleur, Eenheden en schaduw. De custom properties schrijf ik als volgt:
 
 --unit-default: waarde;
 
