@@ -139,5 +139,15 @@ Als een ticket af is dan doe je een pull request en stuur je deze naar je buddy 
 
 <img width="658" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/f764744f-b9b3-4ff0-9879-68ff95d9c8c3">
 
+## Figma design
+
+De Figma design moet pixel perfect nagebouwd worden. De afmetingen worden dus van Figma geïmplementeerd in het project.
+
+https://www.figma.com/file/Z6Pumwj3bwiIMQkYsdCAzm/Code-challenge-Mohammed?type=design&node-id=0-223&mode=design&t=Wc5R7nb4BpH6uq7t-0
+
+## Responsive
+
+De applicatie moet responsive zijn en op elk device gebruikt kunnen worden.
+
 
 
