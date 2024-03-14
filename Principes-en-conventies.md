@@ -26,6 +26,12 @@ We willen ons zelf binnen CSS zo min mogelijk herhalen. Daarom gebruik ik custom
 
 --unit-default: waarde;
 
+```css
+--primary-color: #171717;
+  --tertiary-color: #737373;
+  --secondary-color: #eeeeee;
+```
+
 ## CSS names
 De namen van de CSS classnames worden in camelCase geschreven. Ook kan je duidelijk aan de naam zien wat het doen of voor welke element het bedoeld is:
 
