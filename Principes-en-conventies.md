@@ -27,9 +27,21 @@ We willen ons zelf binnen CSS zo min mogelijk herhalen. Daarom gebruik ik custom
 --unit-default: waarde;
 
 ```css
---primary-color: #171717;
+:root {
+  --primary-color: #171717;
   --tertiary-color: #737373;
   --secondary-color: #eeeeee;
+  --background-color: #ebebeb;
+  --text-color: #343a40;
+  --border-radius: 0.25rem;
+  --box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  --border-color: rgba(128, 128, 128, 0.1);
+  --transition-duration: 0.3s;
+  --font-weight: 700;
+  --title-font-size: 40px;
+  --font-size: 14px;
+  --line-height: 48px;
+}
 ```
 
 ## CSS names
