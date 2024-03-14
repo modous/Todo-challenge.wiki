@@ -11,7 +11,7 @@ In HTML schrijven we in semantische html om zo de toegankelijkheid. Zo vermijden
 
 Bijvoorbeeld:
 
-```HTML# 
+```HTML 
 <main className={styles.main}>
       <section className={styles.todoSection}>
         <h1 className={styles.title}>Todo list</h1>
