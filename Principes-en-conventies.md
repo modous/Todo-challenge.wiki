@@ -121,5 +121,17 @@ Als een dependency niet gebruikt wordt dan wordt deze verwijderd uit je package.
   }
 ```
 
+## Commits
+Bij elke commit schrijven we of het een feat of fix is. Met daarbij de aanpassingen die je hebt verricht:
+
+<img width="228" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/9fbeaf9e-7a4b-49f7-b94c-f68a26100e13">
+
+<img width="444" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/6c70d885-73ee-4b18-a203-234dc77a9f91">
+
+## Git pull requests
+Als een ticket af is dan doe je een pull request en stuur je deze naar je buddy of iemand anders in het web development team. Deze wordt nagekeken en als je de feedback hebt toegepast laat je weer weten dat je de wijzigingen hebt gepusht als dan de PR wordt approved kan je hem mergen.
+
+<img width="658" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/f764744f-b9b3-4ff0-9879-68ff95d9c8c3">
+
 
 
