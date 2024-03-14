@@ -3,7 +3,123 @@
 ## Using prettier
 Om het inspringen van HTML zo netjes mogelijk maken, gebruiken we de extentie Prettier.
 
+<img width="875" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/b3db16c6-b749-46c2-829d-d5562f278e4a">
+
+
+## Semantic HTML
+In HTML schrijven we in semantische html om zo de toegankelijkheid. Zo vermijden het gebruik van <div> en weten screen readers wat ze moeten voorlezen.
+
+Bijvoorbeeld:
+
+```HTML# 
+<main className={styles.main}>
+      <section className={styles.todoSection}>
+        <h1 className={styles.title}>Todo list</h1>
+        <AddTodoForm onAddTodo={handleAddTodo}  />
+        <TodoList data={todos} onTodoChange={handleTodoChange} onDeleteTodo={handleDeleteTodo}/>
+      </section>
+    </main>
+```
+
 ## CSS Custom properties
-We willen ons zelf binnen CSS zo min mogelijk herhalen. Daarom gebruik ik custom properties voor onder meer: Animatie, Kleur, Eenheden en eventueel schaduw. De custom properties schrijf ik als volgt:
+We willen ons zelf binnen CSS zo min mogelijk herhalen. Daarom gebruik ik custom properties voor onder meer: Kleur, Eenheden en eventueel schaduw. De custom properties schrijf ik als volgt:
 
 --unit-default: waarde;
+
+## CSS names
+De namen van de CSS classnames worden in camelCase geschreven. Ook kan je duidelijk aan de naam zien wat het doen of voor welke element het bedoeld is:
+
+```css
+.ulContainer {
+  text-decoration: none;
+  list-style-type: none;
+  padding-inline-start: 0px;
+}
+
+.listItemContainer {
+  border-top: 1px solid var(--border-color);
+  padding-top: 4px;
+  padding-bottom: 4px;
+}
+
+.emptyState {
+  color: rgba(153, 153, 153, 1);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 120px;
+}
+```
+
+## Types/Interfaces
+Het bedrijf gebruikt de letter I om aan te geven dat iets een interface of een type is. Dit wordt gedaan om zo verwarring tussen functions en classnames te voorkomen. 
+
+```typescript
+interface ITodoItem {
+  id: number;
+  title: string;
+  completed: boolean;
+  createdAt: string;
+}
+
+type IAddTodoItemData = Pick<ITodoItem, "title" | "completed">;
+```
+
+
+## Progressive enhancement
+Ik probeer zoveel mogelijk functionaliteit te bouwen in HTML en CSS om de applicatie zo Progressive enhanced mogelijk te maken.
+
+```CSS
+.checkbox:hover {
+  border-color: rgba(23, 23, 23, 1);
+}
+
+.checkbox:checked {
+  border: 2px solid rgba(23, 23, 23, 1);
+  background-color: rgba(23, 23, 23, 1);
+  width: 20px;
+  height: 20px;
+}
+
+.checkbox:focus {
+  border: 2px solid #155dfb;
+}
+```
+
+## Functions
+
+De javascript function names schrijf ik in camelCase omdat hier zo gewerkt wordt in het bedrijf.
+
+```typescript
+const loadData = async () => {}
+
+const handleTodoChange = async (id: number, state: ITodoItem) => {}
+```
+
+## Component names
+Ik schrijf mijn component names in PascalCasing en de mappen waar de files in heten gebruik ik kebab case:
+
+<img width="206" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/fde32e2c-d521-491d-b5da-57b0bccfa81c">
+
+
+## Dependencies
+Als een dependency niet gebruikt wordt dan wordt deze verwijderd uit je package.json file:
+
+```json
+  "dependencies": {
+    "classnames": "^2.5.1",
+    "next": "14.1.0",
+    "react": "^18",
+    "react-icons": "^5.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^18",
+    "eslint": "^8",
+    "eslint-config-next": "14.1.0",
+    "typescript": "^5"
+  }
+```
+
+
+
