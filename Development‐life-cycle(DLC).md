@@ -72,6 +72,11 @@ Hierbij een breakdown schets van de applicatie die ik moet gaan maken:
 
 <img width="387" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/8a50fc71-e029-4b26-a93e-7d8a7c88fbd3">
 
+Ik heb ook even een breakdown schets gemaakt in Figma voor wat meer overzicht:
+
+<img width="945" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/a979a804-7ae0-4b93-9b69-6b9098c104db">
+
+
 ## List component
 
 Ik heb voor de lijst component schetsen gemaakt voor de Loading, Empty en Filled state.
