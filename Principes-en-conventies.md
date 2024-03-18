@@ -183,3 +183,12 @@ De type van bijvoorbeeld een argument moet specifiek zijn. Je maag geen "any" al
   onTodoChange: (id: number, state: ITodoItem) => void;
   onDeleteTodo: (id: number) => void;
 ```
+
+## Progressive enhancement 
+
+De applicate is te gebruiken als de CSS uit staat. Ook ziet de applicatie er hetzelfde uit op elke device omdat ik een CSS reset file heb toegevoegd die alle standaard styling van verschillende browsers uitzet.
+
+<img width="814" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/bf796790-6d7e-4d67-bfec-3a6b90334d5f">
+
+
+Als javascript uitstaat krijg je een infinite load state omdat deze hele applicatie draait op een API die door javascript getoond wordt.
