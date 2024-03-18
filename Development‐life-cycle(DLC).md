@@ -1197,6 +1197,14 @@ Dit zijn de problemen dit hij ondervond:
 
 Grotendeels komt dus door de libraries die ik gebruik om mijn code te laten werken. Ook gebruik ik nu veel client side wat ook nodig is. Wat ik wel nog ga doen is het optimistische UI implementeren waardoor de code geladen wordt voordat hij alle checks uitvoert. 
 
+<img width="453" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/8c940113-d5f3-4d87-96f8-661ef6036222">
+
+voor accessibility heb ik alleen geen label toegevoegd aan mijn checkbox waardoor screenreaders niet goed kunnen weten wat het element is. Ik heb deze toegevoegd en kreeg toen wel een score van 100%:
+
+<img width="463" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/2ca80af7-a66a-4473-a6a2-3ebff7fad9e1">
+
+ 
+
 ## Browser test
 
 Ik heb mijn applicatie in meerdere browsers getest. Op elke browser ziet mijn applicatie er hetzelfde uit door de reset file die ik heb geïmplementeerd en ook doet mijn applicatie het op de browsers die ik hieronder getest heb:
@@ -1213,6 +1221,7 @@ Chrome:
 Opera gx:
 
 <img width="1331" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/d0240116-b5cc-4d54-bab4-d649b5757ec7">
+
 
 
 
