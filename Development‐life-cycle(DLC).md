@@ -1178,3 +1178,41 @@ Nadat ik de code heb aangepast heb ik op "resolve conversation" kunnen drukken e
 
 
 # Testen
+
+## Lighthouse test
+
+Ik heb een lighthouse test gedaan op mijn applicatie en dit kwam er uit: 
+
+<img width="452" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/61244e48-f051-43cf-8bbe-51304d45588b">
+
+Hier een in dept van mijn performance:
+
+<img width="458" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/500aaf66-c954-4e6c-9a7a-ec3941c2f800">
+
+Zoals je ziet is mijn total blocking time erg matig met een tijd van 2.530ms. 
+
+Dit zijn de problemen dit hij ondervond:
+
+<img width="452" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/a18dc4ab-bcbc-45f2-ae3d-1c42b2b6b13f">
+
+Grotendeels komt dus door de libraries die ik gebruik om mijn code te laten werken. Ook gebruik ik nu veel client side wat ook nodig is. Wat ik wel nog ga doen is het optimistische UI implementeren waardoor de code geladen wordt voordat hij alle checks uitvoert. 
+
+## Browser test
+
+Ik heb mijn applicatie in meerdere browsers getest. Op elke browser ziet mijn applicatie er hetzelfde uit door de reset file die ik heb geïmplementeerd en ook doet mijn applicatie het op de browsers die ik hieronder getest heb:
+
+Safari:
+
+<img width="1276" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/7728e34a-598a-466e-8531-61b39ef3c00f">
+
+
+Chrome:
+
+<img width="985" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/967cf743-3b1e-49d5-83fc-f3b3d507b8f9">
+
+Opera gx:
+
+<img width="1331" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/d0240116-b5cc-4d54-bab4-d649b5757ec7">
+
+
+
