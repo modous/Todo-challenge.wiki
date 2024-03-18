@@ -162,4 +162,11 @@ https://www.figma.com/file/Z6Pumwj3bwiIMQkYsdCAzm/Code-challenge-Mohammed?type=d
 De applicatie moet responsive zijn en op elk device gebruikt kunnen worden.
 
 
+## Types
 
+De type van bijvoorbeeld een argument moet specifiek zijn. Je maag geen any als type gebruiken:
+
+```typescript
+  onTodoChange: (id: number, state: ITodoItem) => void;
+  onDeleteTodo: (id: number) => void;
+```
