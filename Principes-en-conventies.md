@@ -159,12 +159,25 @@ https://www.figma.com/file/Z6Pumwj3bwiIMQkYsdCAzm/Code-challenge-Mohammed?type=d
 
 ## Responsive
 
-De applicatie moet responsive zijn en op elk device gebruikt kunnen worden.
+De applicatie moet responsive zijn en op elk device gebruikt kunnen worden. Voor de todo app center ik alles op het scherm. Als het scherm kleiner wordt dan zal hij meebewegen en op gegeven moment smaller worden. Dit doe ik met flex: 1(flex grow). Hij kijkt op basis van hoeveel ruimte hij heeft op het scherm hoeveel hij groeit.
+
+Laptop:
+
+<img width="1193" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/a781b7ba-ab22-4ec2-9e03-454413560d0c">
+
+Telefoon:
+
+<img width="525" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/f42191f1-1353-494b-b0ec-3b09b9c71cb3">
+
+Kleiner scherm:
+
+<img width="299" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/35ee9ba8-abc7-4127-8ff7-93ad9f7ffa93">
+
 
 
 ## Types
 
-De type van bijvoorbeeld een argument moet specifiek zijn. Je maag geen any als type gebruiken:
+De type van bijvoorbeeld een argument moet specifiek zijn. Je maag geen "any" als type gebruiken omdat dit natuurlijk de hele principe van typescript achterlaat:
 
 ```typescript
   onTodoChange: (id: number, state: ITodoItem) => void;
