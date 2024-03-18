@@ -1223,5 +1223,19 @@ Opera gx:
 <img width="1331" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/d0240116-b5cc-4d54-bab4-d649b5757ec7">
 
 
+## Pull requests
+
+Ik heb mijn buddy en andere collega's in het web development team mijn werk laten nachecken met behulp van pull requests. Door ze mijn applicatie te laten testen en de code te checken kreeg ik veel feedback terug die ik moest fixen. Na het fixen van deze comments en ze het weer te laten testen kon ik gaan mergen.
+
+Hier een voorbeeld van een pull request met comments van Montaga: 
+
+<img width="1310" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/cf2ec305-2f1b-4eda-b52b-8437fc974902">
+
+
+Hier de lijst met pull requests:
+
+https://github.com/modous/Todo-challenge/pulls?q=is%3Apr+is%3Aclosed
+
+
 
 
