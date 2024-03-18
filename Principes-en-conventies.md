@@ -192,3 +192,4 @@ De applicate is te gebruiken als de CSS uit staat. Ook ziet de applicatie er het
 
 
 Als javascript uitstaat krijg je een infinite load state omdat deze hele applicatie draait op een API die door javascript getoond wordt.
+Wel is de applicatie volledig te bedienen zonder muis en kan je er gerust doorheen tabben.
