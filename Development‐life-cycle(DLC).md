@@ -1058,8 +1058,123 @@ om te regelen dat als het input veld leeg is bij het wijzigen van de titel hij n
 hij kijkt of de titel gelijk is aan een lege string door trim zorgt hij er ook voor dat alle spaties ook weg worden gehaald zodat hij niet alleen een spatie teruggeeft.
 
 
+## Feature/26 implement optimistic ui
+>19-03-2024
+
+Vandaag heb ik aan de ticket gewerkt: implement optimistic UI. Ik moest hier ervoor zorgen dat er eigenlijk geen laadtijden zijn voor de gebruiker en je dus eerst ziet wat je hebt gedaan en wanneer je response terug krijgt van de server dan wordt er gecheckt of het goed is gegaan of niet. 
+
+Ik ben begonnen met de delete functie optimistisch maken. Zo ziet mijn code eruit:
+
+```typescript
+const handleDeleteTodo = async (todoID: number) => {
+    const prevTodos = [...todos];
+    const deletedTodo = todos.find((todo) => todo.id === todoID);
+    if (!deletedTodo) return;
+
+    setTodos(todos.filter((todo) => todo.id !== todoID));
+
+    try {
+      await deleteData(todoID);
+    } catch (error) {
+      console.error("Failed to delete todo:", error);
+      window.alert("Failed to delete todo. Please try again later.");
+      setTodos(prevTodos);
+    }
+  };
+```
+Ik maak eerst een copy van alle todos en zet die in prevTodos. Daarna maak ik een variabele aan waar ik de gedelete todo in zet. Ik check dit door gebruik te maken van ".find". Hij gaat hier door elk id in de array en checkt of de id overeenkomt met de id van de button die we hebben aangeklikt. Waarna ik nog een if statement heb die je uit de functie returned als de id niet gevonden kan worden. In principe als alles werkt is deze deleteTodo niet nodig.
+
+Nu de belangrijke gedeelte, de setTodos van de useState. Ik update todos in useState met de argumenten die ik in de setTodos stop. Hier maak ik een nieuwe array met de filter functie en ga langs elke todo en check of het id overeenkomt met het id van de deleteknop. Alle todos waarbij de id's niet overeenkomen met het id van de deleteknop worden in de nieuwe array gestopt:
+
+```typescript
+setTodos(todos.filter((todo) => todo.id !== todoID));
+```
+
+Nadat dit is gebeurd wachten we op de data van de api en checken we of het goed is gegaan of niet:
+
+```typescript
+ try {
+      await deleteData(todoID);
+    } catch (error) {
+      console.error("Failed to delete todo:", error);
+      window.alert("Failed to delete todo. Please try again later.");
+      setTodos(prevTodos);
+    }
+```
+als er iets mis is gegaan kom je bij de catch en stop ik de copy van de oude todos in setTodos en krijg je dus de oude versie te zien van de todos zonder de gedelete todo.
 
 
+Hierna ben ik gaan werken aan de handleTodoChange:
+
+```typescript
+const handleTodoChange = async (id: number, state: ITodoItem) => {
+    const prevTodos = [...todos];
+    if (state.title.trim() === "") {
+      return;
+    }
+
+    const updatedTodo = todos.find((todo) => todo.id === id);
+    if (!updatedTodo) return;
+
+    setTodos((prevTodos) =>
+      prevTodos.map((todo) => (todo.id === id ? { ...todo, ...state } : todo))
+    );
+
+    try {
+      await updateData(id, state);
+    } catch (error) {
+      console.error("Failed to update todo:", error);
+      setTodos(prevTodos);
+    }
+  };
+```
+
+Hier maak ik weer een oude state van de todos. waarna ik met setTodos weer een argument meegeef dat een array is met alle todos. hij gaat langs elke item in de array met .map en mergt de nieuwe todo met de nieuwe state van de item in de array. Dit wordt gecheckt met het todo.id en het id van het element waar je op zit.
+
+hierna halen we weer data op uit de api en checken we of het goed is gegaan:
+
+```typescript
+try {
+      await updateData(id, state);
+    } catch (error) {
+      console.error("Failed to update todo:", error);
+      setTodos(prevTodos);
+    }
+```
+
+als het fout is gegaan zetten we de oude todo state weer in setTodos en krijg je de oude state dus weer te zien.
+
+
+En als laatst de handleAddTodo functie:
+
+```typescript
+const handleAddTodo = async (todo: IAddTodoItemData) => {
+    const prevTodos = [...todos];
+    const newTodoData: IAddTodoItemData = {
+      title: todo.title,
+      completed: false,
+    };
+
+    setTodos((prevTodos) => [
+      ...prevTodos,
+      { id: -1, createdAt: "", ...newTodoData },
+    ]);
+
+    if (todo.title.trim() === "") {
+      return;
+    }
+
+    try {
+      const addedTodo = await addData(newTodoData);
+      setTodos((prevTodos) =>
+        prevTodos.map((todo) => (todo.id === -1 ? { ...addedTodo } : todo))
+      );
+    } catch (error) {
+      console.error("Failed to add new todo:", error);
+      setTodos(prevTodos);
+    }
+  };
+```
 
 
 # Integreren
