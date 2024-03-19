@@ -1177,6 +1177,31 @@ const handleAddTodo = async (todo: IAddTodoItemData) => {
 ```
 
 
+In mijn code voeg ik een nieuw todoitem toe aan mijn state met behulp van de variabele newTodoData. Deze variabele vertegenwoordigt een nieuw todo-item dat aan mijn todo-lijst wordt toegevoegd. Aangezien de API automatisch id en createdAt genereert voor nieuwe items, hoef ik deze niet extra toe te voegen aan het type IAddTodoItemData.
+
+Binnen de setTodos functie voeg ik het nieuwe todoitem toe aan mijn bestaande todolijst. Ik wijs een tijdelijke id van -1 toe aan dit nieuwe item, omdat deze waarde nooit wordt gebruikt door een ander todo-item uit de API. De createdAt moet een string zijn, en de rest van de gegevens van het nieuwe todo-item wordt toegevoegd aan het einde van de objectdefinitie.
+
+Vervolgens roep ik de API aan om de nieuwe todo toe te voegen en wacht ik op een reactie. De gegevens van het toegevoegde todo-item worden vervolgens opgeslagen in de variabele 'addedTodo'. Dit stelt me in staat om eventuele gegevens die door de backend zijn gegenereerd, zoals een definitieve id, op te halen en de state van mijn applicatie bij te werken.
+
+```typescript
+ try {
+      const addedTodo = await addData(newTodoData);
+      setTodos((prevTodos) =>
+        prevTodos.map((todo) => (todo.id === -1 ? { ...addedTodo } : todo))
+      );
+    } catch (error) {
+      console.error("Failed to add new todo:", error);
+      setTodos(prevTodos);
+    }
+```
+
+Binnen de setTodos functie gebruik ik opnieuw de map methode om door de oude todo's te itereren en te controleren welke todo overeenkomt met de -1 id die we aan het toegevoegde todoitem hebben toegewezen. Als deze overeenkomst wordt gevonden, wordt het nieuwe todoitem met de bijgewerkte gegevens vanuit de API vervangen. In het tegenovergestelde geval behoudt het todo-item zijn oorspronkelijke gegevens.
+
+
+
+
+
+
 # Integreren
 
 ## Pull request Feature/11 setup nextjs project
