@@ -26,4 +26,12 @@ Ik volg verschillende frontenders op instagram die of memes maken en of nieuwe e
 - frontendjoe
 - nothing_4us
 
+# Slack
+
+Ik krijg van mijn buddy en andere collegas videos en blogs gedeeld over het vakgebied die ik lees of bekijk.
+
+<img width="712" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/d64568c2-c21f-470a-8b78-67dc4bd0e9e8">
+
+<img width="705" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/82e900a7-2b8b-4aa2-9116-13a7db92782e">
+
 
