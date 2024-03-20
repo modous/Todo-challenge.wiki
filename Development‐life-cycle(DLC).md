@@ -1378,4 +1378,10 @@ https://github.com/modous/Todo-challenge/pulls?q=is%3Apr+is%3Aclosed
 
 
 
+## Unit test
+
+Voor het maken van de unit tests heb ik eerst een cursus over Jest gevolgd die stap voor stap uitlegt wat Jest is en wat het doet. Je kan hiermee verschillende tests uitvoeren zoals API tests of Database tests maar Ik ga Jest gebruiken om een unit test uit te voeren in mijn code.
+
+Dit is de cursus die mijn begeleider met mij heeft gedeeld: https://testautomationu.applitools.com/jest-testing-tutorial/chapter4.html
+
 
