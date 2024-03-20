@@ -1379,9 +1379,93 @@ https://github.com/modous/Todo-challenge/pulls?q=is%3Apr+is%3Aclosed
 
 
 ## Unit test
+>20-03-2024
 
 Voor het maken van de unit tests heb ik eerst een cursus over Jest gevolgd die stap voor stap uitlegt wat Jest is en wat het doet. Je kan hiermee verschillende tests uitvoeren zoals API tests of Database tests maar Ik ga Jest gebruiken om een unit test uit te voeren in mijn code.
 
 Dit is de cursus die mijn begeleider met mij heeft gedeeld: https://testautomationu.applitools.com/jest-testing-tutorial/chapter4.html
+
+Ik begonnen met het installeren van alle packages en dependencies van Jest en heb daarna een utils map aangemaakt waar alle functies + tests in gaan:
+
+<img width="256" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/2f9d8d58-058f-4a2f-b228-c3a10ca4e6aa">
+
+ik ben daarna eerst begonnen met het maken van de update todo test. Hiervoor heb ik eerst een update-todos.tsx file aangemaakt en daar de functie in gestopt. Hierin heb ik 3 argumenten meegegeven. Waarna ik op zoek ben gegaan naar de id en als de id kleiner dan 0 is dan krijg je een error terug. 
+
+```typescript
+export function updateTodos(
+  prevTodos: ITodoItem[],
+  id: number,
+  state: Partial<ITodoItem>
+) {
+  const index = prevTodos.findIndex((todo) => todo.id === id);
+
+  if (index < 0) {
+    throw Error(`Could not find todo with ID: ${id}`);
+  }
+
+  const todos = [...prevTodos];
+  todos[index] = { ...todos[index], ...state };
+
+  return todos;
+}
+```
+verder maak ik een copy van de prevTodos waar ik de index in stop en de geupdate data in de todos variabele zet.
+
+
+In de updateTodos.spec.tsx file komt mijn tests. Zo ziet hij er uit:
+
+```typescript
+const { updateTodos } = require("./update-todos");
+
+describe("test if the todos update correctly", () => {
+  test("update todo with matching id", () => {
+    //maak een fake array met objecten er in
+    const prevTodos = [
+      { id: 1, title: "Todo 1", completed: false },
+      { id: 2, title: "Todo 2", completed: true },
+      { id: 3, title: "Todo 3", completed: false },
+    ];
+
+    //maak 2 nieuwe variabele waar je de content van de items in de array wijzigt
+    const id = 3;
+    const state = { title: "Updated Todo", completed: true };
+
+    //de test die de functie uitvoert en vergelijkt of de ID en completed klopt
+    expect(updateTodos(prevTodos, id, state)).toEqual([
+      { id: 1, title: "Todo 1", completed: false },
+      { id: 2, title: "Todo 2", completed: true },
+      { id: 3, title: "Updated Todo", completed: true },
+    ]);
+  });
+  test("todo update when wrong ID", () => {
+    const prevTodos = [
+      { id: 1, title: "Todo 1", completed: false },
+      { id: 2, title: "Todo 2", completed: true },
+      { id: 3, title: "Todo 3", completed: false },
+    ];
+
+    const id = -1;
+    const state = { title: "Updated Todo", completed: true };
+
+    expect(() => updateTodos(prevTodos, id, state)).toThrow(
+      "Could not find todo with ID: -1"
+    );
+  });
+});
+```
+
+Eerst importeer ik de functie in de file door require te gebruiken. Hierna maak ik een describe waar ik in zet wat er in het algemeen getest gaat worden met daarin "test" waar de specifieke text in staat en gebeurd. Zo ziet de test eruit die je terugkrijgt:
+
+Je krijgt eerst te zien wat er fout gaat en wat dus de test niet slaagt:
+
+<img width="897" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/69a532f6-2f2a-452b-923c-e25140ddaa65">
+
+Daarna krijg je een soort overzicht van welke tests er wel zijn geslaagd(in dit geval de rest van de tests passed):
+
+<img width="756" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/70da92a5-6cac-4495-ab18-99dbc6c1f446">
+
+Wat er in deze test fout ging was dat in mijn deleteTodo functie ik de todos returnde en niet de newTodos die dus de de todos laat zien met de verwijderde item. nadat ik dit heb kunnen fixen kreeg ik te zien dat alle tests slaagde:
+
+<img width="751" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/b09ab581-558b-4e96-b78b-f92b6be8656a">
 
 
