@@ -85,30 +85,9 @@ type IAddTodoItemData = Pick<ITodoItem, "title" | "completed">;
 
 
 ## Progressive enhancement
-Ik probeer zoveel mogelijk functionaliteit te bouwen in HTML en CSS om de applicatie zo Progressive enhanced mogelijk te maken. Ook maak ik gebruik van flex 1 voor mijn input veld om zo te kijken naar hoeveel ruimte ik heb en het daarom aanpas aan mijn scherm-grootte. Hierdoor heb ik een applicatie die responsive is en werkt op elk scherm.
+Ik probeer zoveel mogelijk functionaliteit te bouwen in HTML en CSS om de applicatie zo Progressive enhanced mogelijk te maken. 
 
-```CSS
-.input {
-  color: rgba(23, 23, 23, 1);
-  height: 40px;
 
-  border-radius: 8px;
-  border: 1px;
-  gap: 10px;
-  margin-bottom: 24px;
-  border: 1px solid rgba(221, 221, 221, 1);
-  box-shadow: 0px 1px 3px 0px rgba(0, 0, 0, 0.08);
-  padding: 0px;
-
-  font-size: var(--font-size);
-  font-weight: 400;
-  line-height: 16px;
-  letter-spacing: 0em;
-  text-align: left;
-  padding-left: 16px;
-  flex: 1;
-}
-```
 
 ```CSS
 .checkbox:hover {
@@ -182,7 +161,7 @@ https://www.figma.com/file/Z6Pumwj3bwiIMQkYsdCAzm/Code-challenge-Mohammed?type=d
 
 ## Responsive
 
-De applicatie moet responsive zijn en op elk device gebruikt kunnen worden. Voor de todo app center ik alles op het scherm. Als het scherm kleiner wordt dan zal hij meebewegen en op gegeven moment smaller worden. Dit doe ik met flex: 1(flex grow). Hij kijkt op basis van hoeveel ruimte hij heeft op het scherm hoeveel hij groeit.
+De applicatie moet responsive zijn en op elk device gebruikt kunnen worden. Voor de todo app center ik alles op het scherm. Als het scherm kleiner wordt dan zal de input field meebewegen en op gegeven moment smaller worden. Dit doe ik met flex: 1(flex grow). Hij kijkt op basis van hoeveel ruimte hij heeft op het scherm hoeveel hij groeit.
 
 Laptop:
 
